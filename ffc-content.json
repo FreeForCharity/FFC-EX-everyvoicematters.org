@@ -1,0 +1,30 @@
+{
+  "domain": "everyvoicematters.org",
+  "charityName": "Every Voice Matters, Inc.",
+  "websiteSituation": "",
+  "currentWebsiteUrl": "",
+  "domainRegistrar": "",
+  "requesterGitHubUsername": "adibanusrat",
+  "technicalPocGitHubUsername": "adibanusrat",
+  "cloudflareZoneControlled": false,
+  "footer": {
+    "email": "adibanusrat983@gmail.com",
+    "phone": "3364508392",
+    "address": "6306 Andrew Henry Ct, Oak Ridge, North Carolina",
+    "ein": "43-3017948",
+    "irsStatus": "Not yet / pending (pre-501(c)(3))",
+    "guideStarProfileUrl": "",
+    "guideStarDirectProfileUrl": "",
+    "socialLinks": [
+      "facebook: https://www.facebook.com/profile.php?id=61596852450605",
+      "linkedin: https://www.linkedin.com/company/every-voice-matters-inc/"
+    ],
+    "mission": "To improve the lives of children with communication, language, and learning difficulties through awareness, education, advocacy, and support for their families and educators.",
+    "donationUrl": "",
+    "volunteerUrl": ""
+  },
+  "leadership": [],
+  "generatedUtc": "2026-12-12T07:04:34.5640399Z",
+  "pendingFields": ["donationUrl", "volunteerUrl", "guidestar", "team"],
+  "pendingRendered": true
+}
