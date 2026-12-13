@@ -195,16 +195,16 @@ export type SiteConfig = {
 
 export const siteConfig: SiteConfig = {
   name: 'Every Voice Matters, Inc.',
-  tagline: 'Nonprofit Organization',
+  tagline: 'Bridges Diffrences to Build Possibilities',
   mission:
     'To improve the lives of children with communication, language, and learning difficulties through awareness, education, advocacy, and support for their families and educators.',
   // Empty = the footer's Donate / Volunteer links email contactEmail instead.
   donationUrl: '',
   volunteerUrl: '',
   description:
-    'To improve the lives of children with communication, language, and learning difficulties through awareness, education, advocacy, and support for their families and educators.',
+    'Every Voice Matters, Inc. is a nonprofit organization dedicated to raising awareness of speech, language, communication, and learning differences. We empower parents, teachers, and communities through education, early recognition, classroom support, and connections to professional resources so every child has the opportunity to communicate, learn, and thrive.',
   shortDescription:
-    'To improve the lives of children with communication, language, and learning difficulties through awareness, education, advocacy, and support for their families and educators.',
+    "Empowering parents, teachers, and communities to recognize and support children's speech, language, communication, and learning needs. Every voice matters.",
   url: 'https://ffcworkingsite1.org',
   twitterHandle: '',
   contactEmail: 'adibanusrat983@gmail.com',
@@ -242,7 +242,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: ['donationUrl', 'volunteerUrl', 'guidestar', 'team'],
+  pending: ['donationUrl', 'volunteerUrl', 'guidestar'],
 }
 
 function configuredBasePath(): string {
