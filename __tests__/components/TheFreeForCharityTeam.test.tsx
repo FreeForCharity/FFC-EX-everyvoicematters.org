@@ -32,7 +32,8 @@ describe('TheFreeForCharityTeam component', () => {
     render(<TheFreeForCharityTeam />)
     for (const member of team) {
       expect(screen.getByText(member.name)).toBeInTheDocument()
-      expect(screen.getByText(member.role)).toBeInTheDocument()
+      // two members can share a role (two Advisors), so the role may appear more than once
+      expect(screen.getAllByText(member.role).length).toBeGreaterThan(0)
     }
   })
 
